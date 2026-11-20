@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+cd "$ROOT"
+
+if ! gh auth status >/dev/null 2>&1; then
+  echo "GitHub authentication is required. Run: gh auth login" >&2
+  exit 1
+fi
+
+owner="${GITHUB_OWNER:-$(gh api user -q .login)}"
+repo="${GITHUB_REPO:-aigpart-argus}"
+description="Aigpart Argus — native task manager for Omarchy, following the Argus interface"
+
+if gh repo view "$owner/$repo" >/dev/null 2>&1; then
+  git remote set-url origin "https://github.com/$owner/$repo.git"
+else
+  gh repo create "$owner/$repo" --public --description "$description"
+  git remote set-url origin "https://github.com/$owner/$repo.git"
+fi
+
+git push -u origin main
+git push origin v1.0.0
+
+(
+  cd pkgbuild
+  makepkg -f --nodeps
+)
+
+gh release create v1.0.0 \
+  --repo "$owner/$repo" \
+  --title "Aigpart Argus 1.0.0" \
+  --notes-file docs/release-v1.0.0.md \
+  "pkgbuild/aigpart-argus-1.0.0-1-x86_64.pkg.tar.zst"

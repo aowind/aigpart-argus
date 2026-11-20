@@ -1,0 +1,8 @@
+build/
+*.o
+moc_*
+qrc_*
+pkgbuild/pkg/
+pkgbuild/src/
+pkgbuild/*.pkg.tar.*
+*.log

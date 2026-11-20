@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Aigpart Argus
+Name[zh_CN]=Aigpart Argus 任务管理器
+GenericName=Task Manager
+GenericName[zh_CN]=任务管理器
+Comment=Processes, performance, services, startup items and connections
+Comment[zh_CN]=进程、性能、服务、启动项与连接
+Exec=aigpart-argus
+Icon=aigpart-argus
+Terminal=false
+Categories=System;Monitor;
+Keywords=task;process;monitor;system;cpu;memory;
+StartupNotify=true

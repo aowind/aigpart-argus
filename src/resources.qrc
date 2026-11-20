@@ -1,0 +1,30 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="Format.js">Format.js</file>
+        <file alias="Chart.qml">Chart.qml</file>
+        <file alias="Sparkline.qml">Sparkline.qml</file>
+        <file alias="AppButton.qml">AppButton.qml</file>
+        <file alias="IconButton.qml">IconButton.qml</file>
+        <file alias="ToggleSwitch.qml">ToggleSwitch.qml</file>
+        <file alias="ConfirmDialog.qml">ConfirmDialog.qml</file>
+        <file alias="RunTaskDialog.qml">RunTaskDialog.qml</file>
+        <file alias="FileUsageDialog.qml">FileUsageDialog.qml</file>
+        <file alias="HelpOverlay.qml">HelpOverlay.qml</file>
+        <file alias="MetricCard.qml">MetricCard.qml</file>
+        <file alias="OverviewStrip.qml">OverviewStrip.qml</file>
+        <file alias="ProcessPage.qml">ProcessPage.qml</file>
+        <file alias="ProcessDetails.qml">ProcessDetails.qml</file>
+        <file alias="PerformancePage.qml">PerformancePage.qml</file>
+        <file alias="ServicesPage.qml">ServicesPage.qml</file>
+        <file alias="StartupPage.qml">StartupPage.qml</file>
+        <file alias="ConnectionsPage.qml">ConnectionsPage.qml</file>
+        <file alias="HistoryPage.qml">HistoryPage.qml</file>
+        <file alias="SettingsPage.qml">SettingsPage.qml</file>
+        <file alias="SettingRow.qml">SettingRow.qml</file>
+        <file alias="SettingsSection.qml">SettingsSection.qml</file>
+        <file alias="AboutPage.qml">AboutPage.qml</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/zh-CN.json">i18n/zh-CN.json</file>
+    </qresource>
+</RCC>
